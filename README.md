@@ -47,8 +47,8 @@
 
 ## GitHub Stats
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Shahin-Kohzadpour/Shahin-Kohzadpour@main/profile/stats.svg?v=1798089650" alt="Shahin Kohzadpour's GitHub Stats" />
-  <img src="https://cdn.jsdelivr.net/gh/Shahin-Kohzadpour/Shahin-Kohzadpour@main/profile/top-langs.svg?v=1798089650" alt="Most Used Languages" />
+  <img src="https://cdn.jsdelivr.net/gh/Shahin-Kohzadpour/Shahin-Kohzadpour@main/profile/stats.svg?v=1798174981" alt="Shahin Kohzadpour's GitHub Stats" />
+  <img src="https://cdn.jsdelivr.net/gh/Shahin-Kohzadpour/Shahin-Kohzadpour@main/profile/top-langs.svg?v=1798174981" alt="Most Used Languages" />
 </p>
 
 ## Spoken Languages
